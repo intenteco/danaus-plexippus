@@ -61,7 +61,7 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 174016,
-    "path": "\\\\?\\C:\\github\\eco-intent\\danaus-plexippus\\dist\\danaus-plexippus.10d",
+    "path": "\\/?/<workspace>/eco-intent/danaus-plexippus/dist/danaus-plexippus.10d",
     "sha256": "ef0fb0dce0cdceef592fe29e1c9f7234f6063c818b5008423ca859d59d9ef0fe"
   },
   "textures": {

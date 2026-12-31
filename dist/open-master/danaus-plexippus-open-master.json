@@ -1,0 +1,274 @@
+{
+  "schema": "webizen.open-master/v1",
+  "taxon_iri": "https://ns.civics.au/entity/taxa/danaus-plexippus",
+  "scientific_name": "Danaus plexippus Linnaeus",
+  "guild": "insect",
+  "source_note": "promoted verified neural-10d-v2 40k-tri mesh + 2048->1024 PBR atlas (Zlib KTX2)",
+  "human_review_status": "PENDING_HUMAN_REVIEW",
+  "art_approval": "PENDING_HUMAN_REVIEW",
+  "mesh": {
+    "vertices": 25133,
+    "triangles": 40000,
+    "min_y_m": 0.0,
+    "extents_m": [
+      0.0694,
+      0.0571,
+      0.095
+    ]
+  },
+  "skeletal_ibms": [
+    {
+      "name": "thorax",
+      "index": 0,
+      "parent": null,
+      "position_m": [
+        -0.03206,
+        0.0297,
+        -0.01746
+      ],
+      "inverse_bind_matrix": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.03206,
+        -0.0297,
+        0.01746,
+        1.0
+      ]
+    },
+    {
+      "name": "head",
+      "index": 1,
+      "parent": 0,
+      "position_m": [
+        -0.03206,
+        0.03312,
+        0.01104
+      ],
+      "inverse_bind_matrix": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.03206,
+        -0.03312,
+        -0.01104,
+        1.0
+      ]
+    },
+    {
+      "name": "abdomen",
+      "index": 2,
+      "parent": 0,
+      "position_m": [
+        -0.03206,
+        0.02627,
+        -0.04786
+      ],
+      "inverse_bind_matrix": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.03206,
+        -0.02627,
+        0.04786,
+        1.0
+      ]
+    },
+    {
+      "name": "wing_fl",
+      "index": 3,
+      "parent": 0,
+      "position_m": [
+        -0.01123,
+        0.03541,
+        -0.00986
+      ],
+      "inverse_bind_matrix": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.01123,
+        -0.03541,
+        0.00986,
+        1.0
+      ]
+    },
+    {
+      "name": "wing_fr",
+      "index": 4,
+      "parent": 0,
+      "position_m": [
+        -0.05288,
+        0.03541,
+        -0.00986
+      ],
+      "inverse_bind_matrix": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.05288,
+        -0.03541,
+        0.00986,
+        1.0
+      ]
+    },
+    {
+      "name": "wing_hl",
+      "index": 5,
+      "parent": 0,
+      "position_m": [
+        -0.01539,
+        0.03312,
+        -0.02316
+      ],
+      "inverse_bind_matrix": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.01539,
+        -0.03312,
+        0.02316,
+        1.0
+      ]
+    },
+    {
+      "name": "wing_hr",
+      "index": 6,
+      "parent": 0,
+      "position_m": [
+        -0.04872,
+        0.03312,
+        -0.02316
+      ],
+      "inverse_bind_matrix": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.04872,
+        -0.03312,
+        0.02316,
+        1.0
+      ]
+    },
+    {
+      "name": "leg_l",
+      "index": 7,
+      "parent": 0,
+      "position_m": [
+        -0.01678,
+        0.00799,
+        -0.01176
+      ],
+      "inverse_bind_matrix": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.01678,
+        -0.00799,
+        0.01176,
+        1.0
+      ]
+    },
+    {
+      "name": "leg_r",
+      "index": 8,
+      "parent": 0,
+      "position_m": [
+        -0.04733,
+        0.00799,
+        -0.01176
+      ],
+      "inverse_bind_matrix": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.04733,
+        -0.00799,
+        0.01176,
+        1.0
+      ]
+    }
+  ],
+  "primary_10d_sha256": "af50c6cf204e30cef8795d5ba2c9acb8607d38bce0d8dee0c1978f1a8551587f"
+}

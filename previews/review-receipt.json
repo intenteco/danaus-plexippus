@@ -60,16 +60,19 @@
   "schema": "synth.native-10d-preview/v1",
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
-    "bytes": 174016,
-    "path": "\\/?/<workspace>/eco-intent/danaus-plexippus/dist/danaus-plexippus.10d",
-    "sha256": "ef0fb0dce0cdceef592fe29e1c9f7234f6063c818b5008423ca859d59d9ef0fe"
+    "bytes": 187584,
+    "path": "\\\\?\\C:\\synth-output\\scratch\\ecointent_stage\\danaus-plexippus\\subd\\export\\danaus-plexippus-pbr.10d",
+    "sha256": "04b56b885b0c08ee6380a9d03244613fbb734683fb59a4738ad30bd263875e4b"
   },
   "textures": {
-    "status": "no HMC supplied; renderer fallback textures may be used"
+    "auto_discovered": false,
+    "requested": 0,
+    "resident": 0,
+    "status": "no external MAT4 textures referenced"
   },
   "views": [
     {
-      "bytes": 157761,
+      "bytes": 4803833,
       "camera_distance_applied": 0.1486404836177826,
       "camera_distance_requested": 0.1486404836177826,
       "camera_pitch": 0.2800000011920929,
@@ -81,11 +84,11 @@
       "camera_yaw": 0.7200000286102295,
       "file": "three-quarter-view-assumed.png",
       "height": 2048,
-      "sha256": "7ad04143ed225f458be551bc575236c3889cf3bc76211023de435efe3792332b",
+      "sha256": "c7261680e393a9cbaa6475ea37b447c34c9b31ec7be4b1f4bcfa0ca08f160801",
       "width": 2048
     },
     {
-      "bytes": 111096,
+      "bytes": 4733427,
       "camera_distance_applied": 0.1486404836177826,
       "camera_distance_requested": 0.1486404836177826,
       "camera_pitch": 0.11999999731779099,
@@ -97,11 +100,11 @@
       "camera_yaw": 1.5707963705062866,
       "file": "side-view-assumed.png",
       "height": 2048,
-      "sha256": "fb62331c6d37406abe2fb14f2944be7462f9f04cf27bc1550dfe524aebe2f466",
+      "sha256": "9d93369fd94536f64e158a3d01cabbace411e65b85ee572d52d8ba356e988e5e",
       "width": 2048
     },
     {
-      "bytes": 149223,
+      "bytes": 4776395,
       "camera_distance_applied": 0.1486404836177826,
       "camera_distance_requested": 0.1486404836177826,
       "camera_pitch": 0.11999999731779099,
@@ -113,11 +116,8 @@
       "camera_yaw": 0.0,
       "file": "front-view-assumed.png",
       "height": 2048,
-      "sha256": "70e03cfa049f5de6bbbd52bc872e2fc8f72c5647e738455c7ea0abb049efc7ca",
+      "sha256": "cf3ded79623ddb9377ed807e945c0c1f3bf185edd09de77d09b1f1c133c3b7e8",
       "width": 2048
     }
-  ],
-  "work_packet": "TW-16",
-  "slug": "danaus-plexippus",
-  "inspected_by_generator": false
+  ]
 }

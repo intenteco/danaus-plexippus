@@ -61,13 +61,13 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 192320,
-    "path": "\\\\?\\C:\\github\\eco-intent\\danaus-plexippus\\dist\\danaus-plexippus-pbr.10d",
+    "path": "danaus-plexippus/dist/danaus-plexippus-pbr.10d",
     "sha256": "711075ec7333416d9fb74bf82dcbd6a48609f09d130ec7e1af8e0c15098e19cc"
   },
   "textures": {
     "asset_key": "outputs/danaus-plexippus-pbr.10d",
     "auto_discovered": true,
-    "hmc_path": "\\\\?\\C:\\github\\eco-intent\\danaus-plexippus\\dist\\danaus-plexippus.hmc",
+    "hmc_path": "danaus-plexippus/dist/danaus-plexippus.hmc",
     "hmc_sha256": "5a7641f5ca89f4d3e2612a9d3418198864098715818b74d17f5b57cc2afda047",
     "requested": 0,
     "resident": 0
